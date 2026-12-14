@@ -1,8 +1,11 @@
 <div align="center">
 
   <a href="https://github.com/AnalogicGoose">
-    <img src="../assets/banner-dark.svg#gh-dark-mode-only" alt="AnalogicGoose — Friends building random stuff: apps, AI, shaders &amp; games." width="100%" />
-    <img src="../assets/banner-light.svg#gh-light-mode-only" alt="AnalogicGoose — Friends building random stuff: apps, AI, shaders &amp; games." width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="../assets/banner-light.svg" />
+      <img src="../assets/banner-dark.svg" alt="AnalogicGoose — Friends building random stuff: apps, AI, shaders &amp; games." width="100%" />
+    </picture>
   </a>
 
   <br /><br />
@@ -33,8 +36,11 @@
 
 <a id="who-we-are"></a>
 <p align="center">
-  <img src="../assets/sections/section-who-we-are-dark.svg#gh-dark-mode-only" alt="01 // Who We Are" width="100%" />
-  <img src="../assets/sections/section-who-we-are-light.svg#gh-light-mode-only" alt="01 // Who We Are" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/sections/section-who-we-are-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="../assets/sections/section-who-we-are-light.svg" />
+    <img src="../assets/sections/section-who-we-are-dark.svg" alt="01 // Who We Are" width="100%" />
+  </picture>
 </p>
 
 **AnalogicGoose** isn't a company or a rigid product studio — we're a group of friends who love building random projects just to see what we can make work. One month that means writing a native desktop music player with a Rust audio core; another month it's an animated AI companion on your desktop, a GPU glass shader proof-of-concept, or a game prototype.
@@ -45,8 +51,11 @@ Alongside the apps and tools you see here, we also have hands-on experience buil
 
 <a id="flagship"></a>
 <p align="center">
-  <img src="../assets/sections/section-flagship-dark.svg#gh-dark-mode-only" alt="02 // Flagship &amp; Featured" width="100%" />
-  <img src="../assets/sections/section-flagship-light.svg#gh-light-mode-only" alt="02 // Flagship &amp; Featured" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/sections/section-flagship-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="../assets/sections/section-flagship-light.svg" />
+    <img src="../assets/sections/section-flagship-dark.svg" alt="02 // Flagship &amp; Featured" width="100%" />
+  </picture>
 </p>
 
 ### 🏆 Released Flagship: [GoosicReborn](https://github.com/AnalogicGoose/GoosicReborn)
@@ -110,8 +119,11 @@ Alongside the apps and tools you see here, we also have hands-on experience buil
 
 <a id="side-projects"></a>
 <p align="center">
-  <img src="../assets/sections/section-side-projects-dark.svg#gh-dark-mode-only" alt="03 // Side Projects &amp; Lab" width="100%" />
-  <img src="../assets/sections/section-side-projects-light.svg#gh-light-mode-only" alt="03 // Side Projects &amp; Lab" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/sections/section-side-projects-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="../assets/sections/section-side-projects-light.svg" />
+    <img src="../assets/sections/section-side-projects-dark.svg" alt="03 // Side Projects &amp; Lab" width="100%" />
+  </picture>
 </p>
 
 Personal side quests, tool experiments, and prototypes we build for fun and learning:
@@ -147,8 +159,11 @@ Personal side quests, tool experiments, and prototypes we build for fun and lear
 
 <a id="craft"></a>
 <p align="center">
-  <img src="../assets/sections/section-craft-dark.svg#gh-dark-mode-only" alt="04 // Craft &amp; Playgrounds" width="100%" />
-  <img src="../assets/sections/section-craft-light.svg#gh-light-mode-only" alt="04 // Craft &amp; Playgrounds" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/sections/section-craft-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="../assets/sections/section-craft-light.svg" />
+    <img src="../assets/sections/section-craft-dark.svg" alt="04 // Craft &amp; Playgrounds" width="100%" />
+  </picture>
 </p>
 
 Across shipped tools, PoCs, and private game prototypes, this is the toolkit we reach for:
@@ -163,8 +178,11 @@ Across shipped tools, PoCs, and private game prototypes, this is the toolkit we 
 
 <a id="flock"></a>
 <p align="center">
-  <img src="../assets/sections/section-flock-dark.svg#gh-dark-mode-only" alt="05 // The Flock" width="100%" />
-  <img src="../assets/sections/section-flock-light.svg#gh-light-mode-only" alt="05 // The Flock" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/sections/section-flock-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="../assets/sections/section-flock-light.svg" />
+    <img src="../assets/sections/section-flock-dark.svg" alt="05 // The Flock" width="100%" />
+  </picture>
 </p>
 
 > *Organization member visibility is private on GitHub — these are the friends behind AnalogicGoose's original public repositories.*
@@ -211,6 +229,9 @@ Across shipped tools, PoCs, and private game prototypes, this is the toolkit we 
 <br />
 
 <div align="center">
-  <img src="../assets/footer-dark.svg#gh-dark-mode-only" alt="AnalogicGoose — Friends making random things, honk when it compiles." width="100%" />
-  <img src="../assets/footer-light.svg#gh-light-mode-only" alt="AnalogicGoose — Friends making random things, honk when it compiles." width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="../assets/footer-light.svg" />
+    <img src="../assets/footer-dark.svg" alt="AnalogicGoose — Friends making random things, honk when it compiles." width="100%" />
+  </picture>
 </div>
