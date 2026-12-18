@@ -65,7 +65,7 @@
 
     <rect x="280" y="202" width="465" height="34" rx="10" fill="#0F172A" fill-opacity="0.82" stroke="#334155" stroke-width="1" />
     <circle cx="300" cy="219" r="4.5" fill="#4ADE80" />
-    <text x="315" y="224" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.4" fill="#94A3B8">AG // MUSIC PLAYERS · AI APPS · SHADER POCS · GAMES</text>
+    <text x="315" y="224" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.4" fill="#94A3B8">AG // MUSIC PLAYERS · AI APPS · GPU GLASS · GAMES</text>
 
     <g transform="translate(860, 74)">
       <rect x="0" y="0" width="290" height="44" rx="12" fill="#1E293B" fill-opacity="0.58" stroke="#6CB6FF" stroke-opacity="0.38" stroke-width="1" />
@@ -78,7 +78,7 @@
 
       <rect x="0" y="112" width="290" height="44" rx="12" fill="#1E293B" fill-opacity="0.58" stroke="#E9A3C4" stroke-opacity="0.30" stroke-width="1" />
       <circle cx="22" cy="134" r="5" fill="#6CB6FF" />
-      <text x="38" y="139" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#E2E8F0">SparkGlass  ·  Shader PoC</text>
+      <text x="38" y="139" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#E2E8F0">SparkGlass  ·  GPU Glass</text>
 
       <rect x="0" y="168" width="290" height="44" rx="12" fill="#1E293B" fill-opacity="0.58" stroke="#FFB830" stroke-opacity="0.34" stroke-width="1" />
       <circle cx="22" cy="190" r="5" fill="#FFB830" />

@@ -12,11 +12,12 @@
 
   <p>
     <strong>An organization of friends who just enjoy building random software together.</strong><br />
-    <sub>A native music player, an AI desktop companion, a GPU shader PoC, or a random game — if it sounds fun to build, we try it.</sub>
+    <sub>A native music player, an AI desktop companion, a GPU Liquid Glass engine, or a random game — if it sounds fun to build, we try it.</sub>
   </p>
 
   <p>
     <a href="https://github.com/AnalogicGoose/GoosicReborn/releases/latest"><img src="https://img.shields.io/github/v/release/AnalogicGoose/GoosicReborn?style=flat-square&logo=github&color=38A1FF&label=GoosicReborn" alt="GoosicReborn Latest Release" /></a>
+    <a href="https://github.com/AnalogicGoose/SparkGlass/releases/latest"><img src="https://img.shields.io/github/v/release/AnalogicGoose/SparkGlass?style=flat-square&logo=rust&color=38BDF8&label=SparkGlass" alt="SparkGlass Latest Release" /></a>
     <a href="https://github.com/orgs/AnalogicGoose/repositories"><img src="https://img.shields.io/badge/Public%20Repos-17-2563EB?style=flat-square&logo=github&logoColor=white" alt="17 Public Repositories" /></a>
     <img src="https://img.shields.io/badge/Craft-Rust%20%C2%B7%20Swift%20%C2%B7%20C%23%20%C2%B7%20JS%20%C2%B7%20Python-1E293B?style=flat-square" alt="Languages" />
     <img src="https://img.shields.io/badge/Game%20Playgrounds-UEFN%20%C2%B7%20Unreal%20%C2%B7%20Roblox%20%C2%B7%20Godot-478CBF?style=flat-square" alt="Game Engines" />
@@ -43,7 +44,7 @@
   </picture>
 </p>
 
-**AnalogicGoose** isn't a company or a rigid product studio — we're a group of friends who love building random projects just to see what we can make work. One month that means writing a native desktop music player with a Rust audio core; another month it's an animated AI companion on your desktop, a GPU glass shader proof-of-concept, or a game prototype.
+**AnalogicGoose** isn't a company or a rigid product studio — we're a group of friends who love building random projects just to see what we can make work. One month that means writing a native desktop music player with a Rust audio core; another month it's an animated AI companion on your desktop, a GPU Liquid Glass material engine, or a game prototype.
 
 Alongside the apps and tools you see here, we also have hands-on experience building in **UEFN**, **Unreal Engine**, and **Roblox Studio** — most of those experiments never saw the light of day publicly, though they shaped how we think about tools, shaders, and worlds. *(And yes, we're also the fictional OS vendor behind **AG Linux** in `ag-blackout`.)*
 
@@ -77,7 +78,7 @@ Alongside the apps and tools you see here, we also have hands-on experience buil
       <ul>
         <li><strong>macOS:</strong> SwiftUI &amp; AppKit (universal build, macOS 14+)</li>
         <li><strong>Windows:</strong> WinUI 3 / C# (installer &amp; portable ZIP)</li>
-        <li><strong>Linux:</strong> GTK 4 in Rust (alpha Flatpak)</li>
+        <li><strong>Linux:</strong> GTK 4 in Rust powered by <a href="https://github.com/AnalogicGoose/SparkGlass">SparkGlass</a> (alpha Flatpak)</li>
       </ul>
       <p>
         Features live InnerTube catalog browsing, synchronized lyrics, system media controls, and multi-OS CI releases (<code>0.4.x</code>, <code>MIT</code>).
@@ -86,7 +87,7 @@ Alongside the apps and tools you see here, we also have hands-on experience buil
   </tr>
 </table>
 
-### ✨ Active Spotlight & PoC
+### ✨ Production Engine & Active Spotlight
 
 <table>
   <tr>
@@ -101,15 +102,13 @@ Alongside the apps and tools you see here, we also have hands-on experience buil
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🔮 <a href="https://github.com/AnalogicGoose/SparkGlass">SparkGlass</a> — GPU Liquid Glass (PoC)</h4>
+      <h4><img src="../assets/projects/sparkglass-icon.svg" width="20" height="20" alt="" /> <a href="https://github.com/AnalogicGoose/SparkGlass">SparkGlass</a> — GPU Liquid Glass Engine (<code>v0.1.0</code>)</h4>
+      <a href="https://github.com/AnalogicGoose/SparkGlass">
+        <img src="../assets/projects/sparkglass-showcase.jpg" alt="SparkGlass Regular frosted panel and Control refractive pill over photography" width="100%" />
+      </a>
       <p>
-        <em>"Visual fidelity is the product. Everything else is infrastructure."</em>
-      </p>
-      <p>
-        A cross-platform <strong>Proof of Concept</strong> GPU material engine in <strong>Rust + GLSL</strong> that reproduces Apple's <strong>Liquid Glass</strong> — refraction, frost, edge lighting, backdrop-aware blur, and shared SDF surface merging — for native Windows and Linux hosts.
-      </p>
-      <p>
-        SparkGlass owns only the glass and renders into whatever GL context the host already has current via a clean <code>extern "C"</code> ABI (verified byte-identical across <code>winit</code>, plain C, and GTK 4 <code>GtkGLArea</code>).
+        <em>"Visual fidelity is the product. Everything else is infrastructure."</em><br />
+        A production, windowless <strong>Rust + GLSL</strong> GPU material engine reproducing Apple's <strong>Liquid Glass</strong> — <code>IOR 1.5</code> refraction, frost, chromatic dispersion, edge lighting, and shadow — powering <strong>GoosicReborn</strong>'s Linux GTK 4 shell and standalone native apps via a panic-safe <code>extern "C"</code> ABI (12 presets, Linux GTK 4 / EGL verified, <code>MIT</code>).
       </p>
     </td>
   </tr>
@@ -166,7 +165,7 @@ Personal side quests, tool experiments, and prototypes we build for fun and lear
   </picture>
 </p>
 
-Across shipped tools, PoCs, and private game prototypes, this is the toolkit we reach for:
+Across shipped apps, GPU engines, and private game prototypes, this is the toolkit we reach for:
 
 | Area | Tech &amp; Engines |
 | :--- | :--- |
