@@ -30,7 +30,7 @@
 </picture>
 </p>
 
-**AnalogicGoose** isn't a company or a product studio. We're a group of friends who build random projects just to see what we can make work. One month that's a native music player with a Rust audio core. The next, it's an animated AI companion, a GPU Liquid Glass engine, or a game prototype.
+**AnalogicGoose** isn't a company or a product studio. We're a group of friends who build random projects just to see what we can make work. One month that's a native music player with a Rust audio core. The next, it's an animated AI companion, a GPU Liquid Glass engine, a Linux control app for ASUS laptops, or a game prototype.
 
 We've also spent plenty of time in **UEFN**, **Unreal Engine** and **Roblox Studio**. Most of those experiments never went public, but they shaped how we think about tools, shaders and worlds. *(And yes, we're also the fictional OS vendor behind **AG Linux** in `ag-blackout`.)*
 
@@ -141,6 +141,7 @@ An animated original character for Windows, with `"Hey Stella"` wake-word voice 
   <a href="https://github.com/AnalogicGoose/GooseFeather"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/apple/card-goosefeather-dark.svg" /><img src="../assets/apple/card-goosefeather-light.svg" alt="GooseFeather. Godot 4 palette and shader tinting addon." width="49%" /></picture></a>
   <a href="https://github.com/AnalogicGoose/dialogue-flow"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/apple/card-dialogue-flow-dark.svg" /><img src="../assets/apple/card-dialogue-flow-light.svg" alt="dialogue-flow. Graph-based conversation framework for Godot 4 in Rust." width="49%" /></picture></a>
   <a href="https://github.com/AnalogicGoose/ag-blackout"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/apple/card-ag-blackout-dark.svg" /><img src="../assets/apple/card-ag-blackout-light.svg" alt="ag-blackout. Terminal hacking simulator running AG Linux." width="49%" /></picture></a>
+  <a href="https://github.com/AnalogicGoose/tuf-controls"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/apple/card-tuf-controls-dark.svg" /><img src="../assets/apple/card-tuf-controls-light.svg" alt="tuf-controls. Lightweight ASUS laptop control for Linux, with a CLI, TUI and desktop GUI." width="49%" /></picture></a>
   <a href="https://github.com/AnalogicGoose/BarbAI"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/apple/card-barbai-dark.svg" /><img src="../assets/apple/card-barbai-light.svg" alt="BarbAI. Local-first AI assistant with an agentic tool loop." width="49%" /></picture></a>
 </p>
 
@@ -210,7 +211,7 @@ An animated original character for Windows, with `"Hey Stella"` wake-word voice 
         <strong>B1structor</strong>
       </a><br />
       <sub>Bismarck Flores</sub><br /><br />
-      <sub>SparkGlass · GoosicReborn · ag-blackout · BarbAI · Godot side quests</sub>
+      <sub>SparkGlass · GoosicReborn · tuf-controls · ag-blackout · BarbAI · Godot side quests</sub>
     </td>
     <td align="center" width="33%" valign="top">
       <a href="https://github.com/Chocoyito01">
