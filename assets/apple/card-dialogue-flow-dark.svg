@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="300" viewBox="0 0 580 300" fill="none">
+  <defs></defs>
+  <rect width="580" height="300" rx="24" fill="#161617" />
+  <text x="40" y="62" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0.2" fill="#F56300">Godot 4 + Rust</text>
+  <text x="40" y="112" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-0.8" fill="#F5F5F7">dialogue-flow</text>
+  <text x="40" y="158" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.1" fill="#F5F5F7">A reusable, graph-based</text>
+  <text x="40" y="186" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.1" fill="#F5F5F7">conversation framework.</text>
+  <text x="40" y="238" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#86868B">Rust · godot-rust · Early dev</text>
+  <text x="40" y="268" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#2997FF">Learn more ›</text>
+</svg>

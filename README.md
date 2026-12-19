@@ -9,15 +9,20 @@ Organization-wide community health files, visual assets, and the GitHub Organiza
 ├── AGENTS.md                 # Instructions and invariants for AI agents and contributors
 ├── README.md                 # This repository overview
 ├── assets/
-│   ├── banner-dark.svg       # Dark-mode organization hero banner
-│   ├── banner-light.svg      # Light-mode organization hero banner
-│   ├── divider-dark.svg      # Dark-mode section divider
-│   ├── divider-light.svg     # Light-mode section divider
-│   ├── footer-dark.svg       # Dark-mode closing footer
-│   ├── footer-light.svg      # Light-mode closing footer
-│   ├── goose-emblem.svg      # Original AnalogicGoose vector emblem
-│   ├── projects/             # Local media synced from AnalogicGoose public repositories
-│   └── sections/             # Dark and light section banner SVGs
+│   ├── apple/                # Generated light/dark SVGs: hero, section titles, tiles, cards, footer
+│   ├── goose-emblem.svg      # Original AnalogicGoose vector emblem (logo source)
+│   └── projects/             # Local media synced from AnalogicGoose public repositories
+├── scripts/
+│   └── generate-assets.py    # Regenerates everything in assets/apple/
 └── profile/
     └── README.md             # Rendered at https://github.com/AnalogicGoose
+```
+
+## Editing the profile visuals
+
+The SVGs in `assets/apple/` are generated. Change the copy or design tokens in `scripts/generate-assets.py`, then run:
+
+```bash
+python3 scripts/generate-assets.py
+xmllint --noout assets/apple/*.svg
 ```
