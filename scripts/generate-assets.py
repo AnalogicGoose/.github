@@ -93,7 +93,9 @@ for theme, c in THEMES.items():
             text(W / 2, 136, name, 60, 600, c["ink"], "middle", -1.2),
             text(W / 2, 184, tagline, 24, 400, c["ink"], "middle", -0.2),
         ]
-        if key == "sparkglass":
+        if key == "goosic":
+            body.append(icon(f"projects/goosic-icon-{theme}.png", 90, 43, 144))
+        elif key == "sparkglass":
             filename = "sparkglass-icon-dark.png" if theme == "dark" else "sparkglass-icon.png"
             body.append(icon(f"projects/{filename}", 90, 43, 144))
         write(f"apple/product-{key}", theme, svg(W, H, "\n".join(body)))
