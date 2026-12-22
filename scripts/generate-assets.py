@@ -3,6 +3,7 @@
 Usage: python3 scripts/generate-assets.py
 Writes every file in assets/apple/. Edit the copy and tokens here, then re-run.
 """
+import base64
 import re
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -101,6 +102,10 @@ for theme, c in THEMES.items():
             text(W / 2, 136, name, 60, 600, c["ink"], "middle", -1.2),
             text(W / 2, 184, tagline, 24, 400, c["ink"], "middle", -0.2),
         ]
+        if key == "sparkglass":
+            icon = (OUT / "projects/sparkglass-icon.png").read_bytes()
+            encoded = base64.b64encode(icon).decode("ascii")
+            body.append(f'  <image x="90" y="43" width="144" height="144" href="data:image/png;base64,{encoded}" />')
         write(f"apple/product-{key}", theme, svg(W, H, "\n".join(body)))
 
     # ---- GoosicReborn platform spec strip ---------------------------------
@@ -108,7 +113,7 @@ for theme, c in THEMES.items():
     cols = [
         ("macOS", "SwiftUI & AppKit", "Universal build \u00B7 macOS 14+"),
         ("Windows", "WinUI 3 \u00B7 C#", "Installer & portable ZIP"),
-        ("Linux", "GTK 4 \u00B7 Rust \u00B7 SparkGlass", "Alpha Flatpak"),
+        ("Linux", "GTK 4 \u00B7 Rust \u00B7 SparkGlass", "Experimental Flatpak"),
     ]
     body = [f'  <rect width="{W}" height="{H}" rx="28" fill="{c["tile"]}" />']
     for i, (os_, stack, note) in enumerate(cols):
@@ -146,7 +151,7 @@ for theme, c in THEMES.items():
     # ---- Toolkit ---------------------------------------------------------
     W, H = 1200, 330
     groups = [
-        ("Native apps & systems", ["Rust", "SwiftUI / AppKit", "WinUI 3 / C#", "GTK 4", "C ABI", "GLSL / OpenGL"]),
+        ("Native apps & systems", ["Rust", "SwiftUI / AppKit", "WinUI 3 / C#", "GTK 4", "GPUI", "wgpu / GLSL"]),
         ("Desktop AI & tooling", ["Electron", "JavaScript", "Python", "Multi-OS CI"]),
         ("Games & worlds", ["UEFN", "Unreal Engine", "Roblox Studio", "Godot 4"]),
     ]

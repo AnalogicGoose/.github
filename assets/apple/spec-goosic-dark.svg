@@ -10,6 +10,6 @@
   <rect x="400" y="44" width="1" height="96" fill="#424245" />
   <text x="1000" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="-0.5" fill="#F5F5F7">Linux</text>
   <text x="1000" y="108" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#F5F5F7">GTK 4 · Rust · SparkGlass</text>
-  <text x="1000" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#86868B">Alpha Flatpak</text>
+  <text x="1000" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#86868B">Experimental Flatpak</text>
   <rect x="800" y="44" width="1" height="96" fill="#424245" />
 </svg>
