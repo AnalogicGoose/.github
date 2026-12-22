@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="../assets/apple/hero-light.svg" />
-    <img src="../assets/apple/hero-light.svg" alt="AnalogicGoose. Friends building random software, together. Apps. AI. Shaders. Games." width="100%" />
+    <img src="../assets/apple/hero-light.svg" alt="AnalogicGoose. A group of friends building software together. Desktop apps, graphics tools and games." width="100%" />
   </picture>
 </a>
 
@@ -26,13 +26,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/section-who-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/apple/section-who-light.svg" />
-  <img src="../assets/apple/section-who-light.svg" alt="Who we are. Friends, not a studio." width="100%" />
+  <img src="../assets/apple/section-who-light.svg" alt="Who we are. How our projects start." width="100%" />
 </picture>
 </p>
 
-**AnalogicGoose** isn't a company or a product studio. We're a group of friends who build random projects just to see what we can make work. One month that's a native music player with a Rust audio core. The next, it's an animated AI companion, a GPU Liquid Glass engine, a Linux control app for ASUS laptops, or a game prototype.
+We’re **AnalogicGoose**, a group of friends who build things we want to use. Sometimes a feature grows into a project of its own. The glass behind [GoosicReborn](#flagship)’s player controls, for instance, is something you can try in your own app with [SparkGlass](#lineup).
 
-We've also spent plenty of time in **UEFN**, **Unreal Engine** and **Roblox Studio**. Most of those experiments never went public, but they shaped how we think about tools, shaders and worlds. *(And yes, we're also the fictional OS vendor behind **AG Linux** in `ag-blackout`.)*
+We also make game prototypes in **UEFN**, **Unreal Engine** and **Roblox Studio**. In [ag-blackout](https://github.com/AnalogicGoose/ag-blackout), we even run a fictional operating system company.
 
 <br />
 
@@ -71,7 +71,7 @@ We've also spent plenty of time in **UEFN**, **Unreal Engine** and **Roblox Stud
 
 </div>
 
-GoosicReborn plays YouTube Music with a shared Rust playback service, synchronised lyrics and system media controls. The builds above use platform-specific interfaces. A new GPUI interface is in development for all three desktops.
+GoosicReborn plays YouTube Music with a shared Rust playback service, synchronised lyrics and system media controls. The current downloads use platform-specific interfaces. Follow the [shared GPUI interface](https://github.com/AnalogicGoose/GoosicReborn/tree/development/apps/goosic-gpui) for macOS, Windows and Linux.
 
 [Licensing](https://github.com/AnalogicGoose/GoosicReborn#licensing) · GPL-3.0 for the combined application, MIT for the original Rust workspace.
 
