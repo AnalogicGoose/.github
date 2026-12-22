@@ -88,13 +88,7 @@ GoosicReborn plays YouTube Music with a shared Rust playback service, synchronis
 
 <div align="center">
 
-<a href="https://github.com/AnalogicGoose/SparkGlass">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/product-sparkglass-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="../assets/apple/product-sparkglass-light.svg" />
-    <img src="../assets/apple/product-sparkglass-light.svg" alt="SparkGlass. Liquid Glass, rendered on the GPU. In Rust." width="100%" />
-  </picture>
-</a>
+<a href="https://github.com/AnalogicGoose/SparkGlass#gh-dark-mode-only"><picture><img src="../assets/apple/product-sparkglass-dark.svg?v=2" alt="SparkGlass by AnalogicGoose" width="100%" /></picture></a><a href="https://github.com/AnalogicGoose/SparkGlass#gh-light-mode-only"><picture><img src="../assets/apple/product-sparkglass-light.svg?v=2" alt="SparkGlass by AnalogicGoose" width="100%" /></picture></a>
 
 <a href="https://github.com/AnalogicGoose/SparkGlass">Learn more ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/AnalogicGoose/SparkGlass/releases/latest">Download ›</a>
 
