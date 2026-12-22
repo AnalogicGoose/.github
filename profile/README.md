@@ -65,13 +65,15 @@ We've also spent plenty of time in **UEFN**, **Unreal Engine** and **Roblox Stud
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/spec-goosic-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/apple/spec-goosic-light.svg" />
-  <img src="../assets/apple/spec-goosic-light.svg" alt="macOS: SwiftUI and AppKit, universal build, macOS 14+. Windows: WinUI 3 and C#, installer and portable ZIP. Linux: GTK 4, Rust and SparkGlass, alpha Flatpak." width="100%" />
+  <img src="../assets/apple/spec-goosic-light.svg" alt="macOS: SwiftUI and AppKit, universal build, macOS 14+. Windows: WinUI 3 and C#, installer and portable ZIP. Linux: GTK 4, Rust and SparkGlass, experimental Flatpak." width="100%" />
 </picture>
 </p>
 
 </div>
 
-One `goosic-core` Rust playback engine, three truly native shells. Live catalog browsing, synchronized lyrics, system media controls, and multi-OS CI releases. `MIT`.
+GoosicReborn plays YouTube Music with a shared Rust playback service, synchronised lyrics and system media controls. The builds above use platform-specific interfaces. A new GPUI interface is in development for all three desktops.
+
+[Licensing](https://github.com/AnalogicGoose/GoosicReborn#licensing) · GPL-3.0 for the combined application, MIT for the original Rust workspace.
 
 <br />
 
@@ -102,7 +104,7 @@ One `goosic-core` Rust playback engine, three truly native shells. Live catalog 
 
 </div>
 
-A windowless **Rust + GLSL** material engine: `IOR 1.5` refraction, frost, chromatic dispersion, edge lighting and shadow. It powers GoosicReborn's Linux shell and plugs into native apps through a panic-safe `extern "C"` ABI. 12 presets, `MIT`.
+SparkGlass draws frosted sidebars, clear controls and floating players over an app’s own content. The [wgpu renderer in development](https://github.com/AnalogicGoose/SparkGlass/tree/develop) brings Goosic’s light and dark tint controls to Direct3D 12, Vulkan and Metal. [MIT](https://github.com/AnalogicGoose/SparkGlass/blob/main/LICENSE).
 
 <br />
 
@@ -180,7 +182,7 @@ An animated original character for Windows, with `"Hey Stella"` wake-word voice 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/toolkit-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/apple/toolkit-light.svg" />
-  <img src="../assets/apple/toolkit-light.svg" alt="Native apps and systems: Rust, SwiftUI and AppKit, WinUI 3 and C#, GTK 4, C ABI, GLSL and OpenGL. Desktop AI and tooling: Electron, JavaScript, Python, multi-OS CI. Games and worlds: UEFN, Unreal Engine, Roblox Studio, Godot 4." width="100%" />
+  <img src="../assets/apple/toolkit-light.svg" alt="Native apps and systems: Rust, SwiftUI and AppKit, WinUI 3 and C#, GTK 4, GPUI, wgpu and GLSL. Desktop AI and tooling: Electron, JavaScript, Python, multi-OS CI. Games and worlds: UEFN, Unreal Engine, Roblox Studio, Godot 4." width="100%" />
 </picture>
 </p>
 
