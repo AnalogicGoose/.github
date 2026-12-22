@@ -4,7 +4,6 @@ Usage: python3 scripts/generate-assets.py
 Writes every file in assets/apple/. Edit the copy and tokens here, then re-run.
 """
 import base64
-import re
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -24,17 +23,9 @@ THEMES = {
     ),
 }
 
-# The goose emblem is nested as an inner <svg> so its own defs and viewBox stay intact.
-emblem = (OUT / "goose-emblem.svg").read_text()
-emblem_inner = re.search(r"<svg[^>]*>(.*)</svg>", emblem, re.S).group(1)
-logo_defs = ""
-
-
-def logo(x, y, size):
-    return (
-        f'<svg x="{x:.1f}" y="{y:.1f}" width="{size}" height="{size * 282 / 289:.1f}" '
-        f'viewBox="0 0 289 282">{emblem_inner}</svg>'
-    )
+def icon(path, x, y, size):
+    encoded = base64.b64encode((OUT / path).read_bytes()).decode("ascii")
+    return f'  <image x="{x}" y="{y}" width="{size}" height="{size}" href="data:image/png;base64,{encoded}" />'
 
 
 def svg(w, h, body, defs=""):
@@ -63,17 +54,17 @@ for theme, c in THEMES.items():
     W, H = 1200, 500
     body = [
         f'  <rect width="{W}" height="{H}" rx="28" fill="{c["tile"]}" />',
-        logo(W / 2 - 52, 64, 104),
+        icon(f"goose-{theme}.png", 528, 44, 144),
         text(W / 2, 262, "AnalogicGoose", 76, 600, c["ink"], "middle", -1.6),
-        text(W / 2, 314, "Friends building random software, together.", 28, 400, c["ink"], "middle", -0.3),
-        text(W / 2, 360, "Apps. AI. Shaders. Games.", 21, 400, c["sub"], "middle", -0.1),
+        text(W / 2, 314, "A group of friends building software together.", 28, 400, c["ink"], "middle", -0.3),
+        text(W / 2, 360, "Desktop apps, graphics tools and games.", 21, 400, c["sub"], "middle", -0.1),
         text(W / 2, 424, "Explore the lineup \u203A", 21, 400, c["link"], "middle"),
     ]
-    write("apple/hero", theme, svg(W, H, "\n".join(body), logo_defs))
+    write("apple/hero", theme, svg(W, H, "\n".join(body)))
 
     # ---- Section headlines (two-tone, Apple Store style) -----------------
     sections = {
-        "who": ("Who we are.", "Friends, not a studio."),
+        "who": ("Who we are.", "How our projects start."),
         "flagship": ("The flagship.", "Our main release, out in the wild."),
         "lineup": ("Also in the lineup.", "The engine and the companion."),
         "side": ("Side quests.", "Built for fun, and for learning."),
@@ -103,9 +94,8 @@ for theme, c in THEMES.items():
             text(W / 2, 184, tagline, 24, 400, c["ink"], "middle", -0.2),
         ]
         if key == "sparkglass":
-            icon = (OUT / "projects/sparkglass-icon.png").read_bytes()
-            encoded = base64.b64encode(icon).decode("ascii")
-            body.append(f'  <image x="90" y="43" width="144" height="144" href="data:image/png;base64,{encoded}" />')
+            filename = "sparkglass-icon-dark.png" if theme == "dark" else "sparkglass-icon.png"
+            body.append(icon(f"projects/{filename}", 90, 43, 144))
         write(f"apple/product-{key}", theme, svg(W, H, "\n".join(body)))
 
     # ---- GoosicReborn platform spec strip ---------------------------------

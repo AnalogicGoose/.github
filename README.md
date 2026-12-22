@@ -10,7 +10,8 @@ Organization-wide community health files, visual assets, and the GitHub Organiza
 ├── README.md                 # This repository overview
 ├── assets/
 │   ├── apple/                # Generated light/dark SVGs: hero, section titles, tiles, cards, footer
-│   ├── goose-emblem.svg      # Original AnalogicGoose vector emblem (logo source)
+│   ├── goose-emblem.svg      # Original AnalogicGoose vector emblem
+│   ├── goose-{light,dark}.png   # Homepage icons for each GitHub theme
 │   └── projects/             # Local media synced from AnalogicGoose public repositories
 ├── scripts/
 │   └── generate-assets.py    # Regenerates everything in assets/apple/
