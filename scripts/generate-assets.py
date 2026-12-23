@@ -57,16 +57,16 @@ for theme, c in THEMES.items():
         icon(f"goose-{theme}.png", 528, 44, 144),
         text(W / 2, 262, "AnalogicGoose", 76, 600, c["ink"], "middle", -1.6),
         text(W / 2, 314, "A group of friends building software together.", 28, 400, c["ink"], "middle", -0.3),
-        text(W / 2, 360, "Desktop apps, graphics tools and games.", 21, 400, c["sub"], "middle", -0.1),
-        text(W / 2, 424, "Explore the lineup \u203A", 21, 400, c["link"], "middle"),
+        text(W / 2, 360, "Desktop apps, a GPU glass library and games.", 21, 400, c["sub"], "middle", -0.1),
+        text(W / 2, 424, "Explore our apps \u203A", 21, 400, c["link"], "middle"),
     ]
     write("apple/hero", theme, svg(W, H, "\n".join(body)))
 
     # ---- Section headlines (two-tone, Apple Store style) -----------------
     sections = {
         "who": ("Who we are.", "How our projects start."),
-        "flagship": ("The flagship.", "Our main release, out in the wild."),
-        "lineup": ("Also in the lineup.", "The engine and the companion."),
+        "apps": ("Our apps.", "Shipped for your desktop."),
+        "library": ("The library.", "The glass behind our apps."),
         "side": ("Side quests.", "Built for fun, and for learning."),
         "toolkit": ("The toolkit.", "What we reach for."),
         "flock": ("The flock.", "The friends behind it all."),
@@ -81,9 +81,9 @@ for theme, c in THEMES.items():
 
     # ---- Product title tiles ---------------------------------------------
     products = {
-        "goosic": ("Flagship", "GoosicReborn", "Your YouTube Music, at home on your desktop."),
-        "sparkglass": ("Engine", "SparkGlass", "Liquid Glass, rendered on the GPU. In Rust."),
-        "stella": ("Companion", "Stella", "Most assistants wait in a tab. Stella lives on your desktop."),
+        "goosic": ("Music \u00B7 Powered by SparkGlass", "GoosicReborn", "Your YouTube Music, at home on your desktop."),
+        "glint": ("New \u00B7 Powered by SparkGlass", "Glint", "A fast little launcher for Windows 11, made of glass."),
+        "sparkglass": ("Rust Library", "SparkGlass", "Liquid Glass in Rust. Powering GoosicReborn and Glint."),
     }
     for key, (eyebrow, name, tagline) in products.items():
         W, H = 1200, 230
@@ -100,24 +100,37 @@ for theme, c in THEMES.items():
             body.append(icon(f"projects/{filename}", 90, 43, 144))
         write(f"apple/product-{key}", theme, svg(W, H, "\n".join(body)))
 
-    # ---- GoosicReborn platform spec strip ---------------------------------
-    W, H = 1200, 180
-    cols = [
-        ("macOS", "SwiftUI & AppKit", "Universal build \u00B7 macOS 14+"),
-        ("Windows", "WinUI 3 \u00B7 C#", "Installer & portable ZIP"),
-        ("Linux", "GTK 4 \u00B7 Rust \u00B7 SparkGlass", "Experimental Flatpak"),
-    ]
-    body = [f'  <rect width="{W}" height="{H}" rx="28" fill="{c["tile"]}" />']
-    for i, (os_, stack, note) in enumerate(cols):
-        cx = 200 + i * 400
-        body += [
-            text(cx, 72, os_, 32, 600, c["ink"], "middle", -0.5),
-            text(cx, 108, stack, 17, 400, c["ink"], "middle"),
-            text(cx, 134, note, 15, 400, c["sub"], "middle"),
-        ]
-        if i:
-            body.append(f'  <rect x="{cx - 200}" y="44" width="1" height="96" fill="{c["hair"]}" />')
-    write("apple/spec-goosic", theme, svg(W, H, "\n".join(body)))
+    # ---- 3-column spec strips ---------------------------------------------
+    specs = {
+        "goosic": [
+            ("macOS", "GPUI \u00B7 wgpu \u00B7 System glass", "Universal build \u00B7 macOS 14+"),
+            ("Windows", "GPUI \u00B7 wgpu \u00B7 SparkGlass", "Setup & portable ZIP"),
+            ("Linux", "GPUI \u00B7 wgpu \u00B7 SparkGlass", "AppImage \u00B7 Experimental"),
+        ],
+        "glint": [
+            ("Alt + Space", "Apps, files & clipboard", "Forgiving search \u00B7 Custom words"),
+            ("Direct3D 11", "Powered by SparkGlass", "Live refraction & melting glass"),
+            ("Out of the way", "~15 MB idle \u00B7 Windows 11", "Zero telemetry \u00B7 Releases GPU"),
+        ],
+        "sparkglass": [
+            ("Core (CPU)", "glam only \u00B7 no GPU needed", "GlassScene, 13 presets & MorphShape"),
+            ("wgpu (default)", "D3D12 \u00B7 Vulkan \u00B7 Metal", "Powers GoosicReborn"),
+            ("Direct3D 11", "Windows \u00B7 premultiplied BGRA", "Powers Glint"),
+        ],
+    }
+    for key, cols in specs.items():
+        W, H = 1200, 180
+        body = [f'  <rect width="{W}" height="{H}" rx="28" fill="{c["tile"]}" />']
+        for i, (heading, stack, note) in enumerate(cols):
+            cx = 200 + i * 400
+            body += [
+                text(cx, 72, heading, 32, 600, c["ink"], "middle", -0.5),
+                text(cx, 108, stack, 17, 400, c["ink"], "middle"),
+                text(cx, 134, note, 15, 400, c["sub"], "middle"),
+            ]
+            if i:
+                body.append(f'  <rect x="{cx - 200}" y="44" width="1" height="96" fill="{c["hair"]}" />')
+        write(f"apple/spec-{key}", theme, svg(W, H, "\n".join(body)))
 
     # ---- Side-quest cards (2-up, each its own linked image) --------------
     cards = {
@@ -143,8 +156,8 @@ for theme, c in THEMES.items():
     # ---- Toolkit ---------------------------------------------------------
     W, H = 1200, 330
     groups = [
-        ("Native apps & systems", ["Rust", "SwiftUI / AppKit", "WinUI 3 / C#", "GTK 4", "GPUI", "wgpu / GLSL"]),
-        ("Desktop AI & tooling", ["Electron", "JavaScript", "Python", "Multi-OS CI"]),
+        ("Native apps & systems", ["Rust", "GPUI", "wgpu & Direct3D 11", "WGSL / HLSL / GLSL", "SwiftUI & WinUI 3"]),
+        ("Desktop AI & tooling", ["Python", "llama.cpp", "Electron & JavaScript", "Multi-OS CI"]),
         ("Games & worlds", ["UEFN", "Unreal Engine", "Roblox Studio", "Godot 4"]),
     ]
     body = [f'  <rect width="{W}" height="{H}" rx="28" fill="{c["tile"]}" />']

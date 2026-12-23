@@ -1,20 +1,21 @@
 <div align="center">
 
-<a href="#flagship">
+<a href="#apps">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="../assets/apple/hero-light.svg" />
-    <img src="../assets/apple/hero-light.svg" alt="AnalogicGoose. A group of friends building software together. Desktop apps, graphics tools and games." width="100%" />
+    <img src="../assets/apple/hero-light.svg" alt="AnalogicGoose. A group of friends building software together. Desktop apps, a GPU glass library and games." width="100%" />
   </picture>
 </a>
 
 <p>
   <a href="https://github.com/AnalogicGoose/GoosicReborn/releases/latest"><img src="https://img.shields.io/github/v/release/AnalogicGoose/GoosicReborn?style=flat&label=GoosicReborn&labelColor=1D1D1F&color=0071E3" alt="GoosicReborn latest release" /></a>
+  <a href="https://github.com/AnalogicGoose/Glint/releases/latest"><img src="https://img.shields.io/github/v/release/AnalogicGoose/Glint?style=flat&label=Glint&labelColor=1D1D1F&color=0071E3" alt="Glint latest release" /></a>
   <a href="https://github.com/AnalogicGoose/SparkGlass/releases/latest"><img src="https://img.shields.io/github/v/release/AnalogicGoose/SparkGlass?style=flat&label=SparkGlass&labelColor=1D1D1F&color=0071E3" alt="SparkGlass latest release" /></a>
 </p>
 
 <p>
-  <a href="#who-we-are">Who we are</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#flagship">Flagship</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#lineup">Lineup</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#side-quests">Side quests</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#toolkit">Toolkit</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#flock">The flock</a>
+  <a href="#who-we-are">Who we are</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#apps">Our apps</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#library">The library</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#side-quests">Side quests</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#toolkit">Toolkit</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#flock">The flock</a>
 </p>
 
 </div>
@@ -30,18 +31,18 @@
 </picture>
 </p>
 
-We’re **AnalogicGoose**, a group of friends who build things we want to use. Sometimes a feature grows into a project of its own. The glass behind [GoosicReborn](#flagship)’s player controls, for instance, is something you can try in your own app with [SparkGlass](#lineup).
+We’re **AnalogicGoose**, a group of friends who build software we want to use. Sometimes a single idea grows into the foundation for everything else: the Liquid Glass library we built for [GoosicReborn](#apps), [SparkGlass](#library), now powers both GoosicReborn and [Glint](#glint) — our second deployed desktop app.
 
 We also make game prototypes in **UEFN**, **Unreal Engine** and **Roblox Studio**. In [ag-blackout](https://github.com/AnalogicGoose/ag-blackout), we even run a fictional operating system company.
 
 <br />
 
-<a id="flagship"></a>
+<a id="apps"></a>
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/section-flagship-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/apple/section-flagship-light.svg" />
-  <img src="../assets/apple/section-flagship-light.svg" alt="The flagship. Our main release, out in the wild." width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/section-apps-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/apple/section-apps-light.svg" />
+  <img src="../assets/apple/section-apps-light.svg" alt="Our apps. Shipped for your desktop." width="100%" />
 </picture>
 </p>
 
@@ -55,7 +56,7 @@ We also make game prototypes in **UEFN**, **Unreal Engine** and **Roblox Studio*
   </picture>
 </a>
 
-<a href="https://github.com/AnalogicGoose/GoosicReborn">Learn more ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/AnalogicGoose/GoosicReborn/releases/latest">Download ›</a>
+<a href="https://github.com/AnalogicGoose/GoosicReborn">Learn more ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/AnalogicGoose/GoosicReborn/releases/latest">Download ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="#library">Powered by SparkGlass ›</a>
 
 <br />
 
@@ -65,62 +66,89 @@ We also make game prototypes in **UEFN**, **Unreal Engine** and **Roblox Studio*
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/spec-goosic-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/apple/spec-goosic-light.svg" />
-  <img src="../assets/apple/spec-goosic-light.svg" alt="macOS: SwiftUI and AppKit, universal build, macOS 14+. Windows: WinUI 3 and C#, installer and portable ZIP. Linux: GTK 4, Rust and SparkGlass, experimental Flatpak." width="100%" />
+  <img src="../assets/apple/spec-goosic-light.svg" alt="macOS: GPUI, wgpu and system glass, universal build, macOS 14+. Windows: GPUI, wgpu and SparkGlass, setup and portable ZIP. Linux: GPUI, wgpu and SparkGlass, experimental AppImage." width="100%" />
 </picture>
 </p>
 
 </div>
 
-GoosicReborn plays YouTube Music with a shared Rust playback service, synchronised lyrics and system media controls. The current downloads use platform-specific interfaces. Follow the [shared GPUI interface](https://github.com/AnalogicGoose/GoosicReborn/tree/development/apps/goosic-gpui) for macOS, Windows and Linux.
+GoosicReborn plays YouTube Music through one shared Rust playback authority, synchronized kinetic lyrics and system media controls. New development runs on a unified **GPUI + wgpu** desktop interface across macOS, Windows and Linux (including a Linux AppImage), **Powered by [SparkGlass](https://github.com/AnalogicGoose/SparkGlass)** for Liquid Glass on Windows and Linux (and native system glass on newer macOS), while earlier stable releases shipped SwiftUI and WinUI 3 shells.
 
-[Licensing](https://github.com/AnalogicGoose/GoosicReborn#licensing) · GPL-3.0 for the combined application, MIT for the original Rust workspace.
+[Licensing](https://github.com/AnalogicGoose/GoosicReborn#licensing) · Licensed under `GPL-3.0-or-later`.
 
 <br />
 
-<a id="lineup"></a>
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/section-lineup-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/apple/section-lineup-light.svg" />
-  <img src="../assets/apple/section-lineup-light.svg" alt="Also in the lineup. The engine and the companion." width="100%" />
-</picture>
-</p>
-
+<a id="glint"></a>
 <div align="center">
 
-<a href="https://github.com/AnalogicGoose/SparkGlass#gh-dark-mode-only"><picture><img src="../assets/apple/product-sparkglass-dark.svg?v=2" alt="SparkGlass by AnalogicGoose" width="100%" /></picture></a><a href="https://github.com/AnalogicGoose/SparkGlass#gh-light-mode-only"><picture><img src="../assets/apple/product-sparkglass-light.svg?v=2" alt="SparkGlass by AnalogicGoose" width="100%" /></picture></a>
-
-<a href="https://github.com/AnalogicGoose/SparkGlass">Learn more ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/AnalogicGoose/SparkGlass/releases/latest">Download ›</a>
-
-<br />
-
-<a href="https://github.com/AnalogicGoose/SparkGlass"><img src="../assets/projects/sparkglass-showcase.jpg" alt="SparkGlass frosted panel and refractive pill over photography" width="100%" /></a>
-
-</div>
-
-SparkGlass draws frosted sidebars, clear controls and floating players over an app’s own content. The [wgpu renderer in development](https://github.com/AnalogicGoose/SparkGlass/tree/develop) brings Goosic’s light and dark tint controls to Direct3D 12, Vulkan and Metal. [MIT](https://github.com/AnalogicGoose/SparkGlass/blob/main/LICENSE).
-
-<br />
-
-<div align="center">
-
-<a href="https://github.com/AnalogicGoose/Stella">
+<a href="https://github.com/AnalogicGoose/Glint">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/product-stella-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="../assets/apple/product-stella-light.svg" />
-    <img src="../assets/apple/product-stella-light.svg" alt="Stella. Most assistants wait in a tab. Stella lives on your desktop." width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/product-glint-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="../assets/apple/product-glint-light.svg" />
+    <img src="../assets/apple/product-glint-light.svg" alt="Glint. A fast little launcher for Windows 11, made of glass." width="100%" />
   </picture>
 </a>
 
-<a href="https://github.com/AnalogicGoose/Stella">Learn more ›</a>
+<a href="https://github.com/AnalogicGoose/Glint">Learn more ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/AnalogicGoose/Glint/releases/latest">Download ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="#library">Powered by SparkGlass ›</a>
 
 <br />
 
-<a href="https://github.com/AnalogicGoose/Stella"><img src="../assets/projects/stella-states.png" alt="Stella animated states: idle, listening, thinking, speaking" width="100%" /></a>
+<a href="https://github.com/AnalogicGoose/Glint"><img src="../assets/projects/glint-demo.webp" alt="Glint on Windows 11: glass chips melting into the search bar and opening into panels" width="100%" /></a>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/spec-glint-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/apple/spec-glint-light.svg" />
+  <img src="../assets/apple/spec-glint-light.svg" alt="Alt + Space: apps, files and clipboard, forgiving search and custom words. Direct3D 11: powered by SparkGlass, live refraction and melting glass. Out of the way: ~15 MB idle on Windows 11, zero telemetry, releases GPU." width="100%" />
+</picture>
+</p>
 
 </div>
 
-An animated original character for Windows, with `"Hey Stella"` wake-word voice chat, local transcription, opt-in memory and PC helpers. Built with Electron, JavaScript and Python.
+Our second deployed desktop app: press `Alt+Space`, type a few letters, and launch apps, jump to recent files, paste from clipboard history, toggle PC controls, or open grouped workspaces with one custom word. Built in Rust with `windows-rs` and **Powered by [SparkGlass](https://github.com/AnalogicGoose/SparkGlass)** over Direct3D 11 for real live refraction and melting `MorphShape` transitions — with zero telemetry and roughly 15 MB of memory while hidden.
+
+[License](https://github.com/AnalogicGoose/Glint/blob/main/LICENSE) · Proprietary freeware, free to download and use.
+
+<br />
+
+<a id="library"></a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/section-library-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/apple/section-library-light.svg" />
+  <img src="../assets/apple/section-library-light.svg" alt="The library. The glass behind our apps." width="100%" />
+</picture>
+</p>
+
+<div align="center">
+
+<a href="https://github.com/AnalogicGoose/SparkGlass">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/product-sparkglass-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="../assets/apple/product-sparkglass-light.svg" />
+    <img src="../assets/apple/product-sparkglass-light.svg" alt="SparkGlass. Liquid Glass in Rust. Powering GoosicReborn and Glint." width="100%" />
+  </picture>
+</a>
+
+<a href="https://github.com/AnalogicGoose/SparkGlass">Learn more ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/AnalogicGoose/SparkGlass/releases/latest">Releases ›</a>
+
+<br />
+
+<a href="https://github.com/AnalogicGoose/SparkGlass"><img src="../assets/projects/sparkglass-d3d11.jpg" alt="SparkGlass Direct3D 11 renders in light and dark showing melting drops, a growing bar, and a glass-on-glass panel" width="100%" /></a>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/spec-sparkglass-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../assets/apple/spec-sparkglass-light.svg" />
+  <img src="../assets/apple/spec-sparkglass-light.svg" alt="Core (CPU): glam only, GlassScene, 13 presets and MorphShape. wgpu (default): D3D12, Vulkan and Metal, powers GoosicReborn. Direct3D 11: Windows premultiplied BGRA, powers Glint." width="100%" />
+</picture>
+</p>
+
+</div>
+
+SparkGlass has consolidated into a pure-Rust GPU Liquid Glass library that reads the frame your app has already drawn while you keep full control of your window, input and render loop. It ships a pure-CPU core (`glam`, 13 presets, `MorphShape` SDFs), a default cross-platform **wgpu** renderer (Direct3D 12, Vulkan, Metal — powering [GoosicReborn](#apps)), and an optional Windows **Direct3D 11** renderer with melting shapes and glass-on-glass stacking (powering [Glint](#glint)). The archived OpenGL / C ABI series remains available on earlier tags.
+
+Dual-licensed: [GPL-3.0-only](https://github.com/AnalogicGoose/SparkGlass/blob/main/LICENSE) for open source · [Commercial license](https://github.com/AnalogicGoose/SparkGlass/blob/main/LICENSE-COMMERCIAL.md) for proprietary use.
 
 <br />
 
@@ -142,12 +170,13 @@ An animated original character for Windows, with `"Hey Stella"` wake-word voice 
 </p>
 
 <details>
-<summary><strong>The archive.</strong> Forks, predecessors and lab experiments (10 more public repositories).</summary>
+<summary><strong>The archive.</strong> Forks, predecessors and lab experiments (11 more public repositories).</summary>
 
 <br />
 
 | Repository | What it is | Stack | Notes |
 | :--- | :--- | :--- | :--- |
+| **[Stella](https://github.com/AnalogicGoose/Stella)** | Animated Windows desktop AI companion with `"Hey Stella"` wake-word voice chat, local transcription, opt-in memory and PC helpers. | `Electron` `JavaScript` `Python` | On hold / archived — may or may not resume |
 | **[tuf-f15-controls](https://github.com/AnalogicGoose/tuf-f15-controls)** | macOS fan, temp, power limit, charge limit and keyboard backlight controls for the ASUS TUF Dash F15 (`FX517ZM`). | `ASL` `C++` `Swift` | Port of `thanhnndev/ga403wm-hackintosh` (`BSD-3-Clause-Clear`) |
 | **[Goosic](https://github.com/AnalogicGoose/Goosic)** | The original YouTube Music desktop client, using InnerTube and a persistent WebPlayer. | `TypeScript` `Rust` | `GPL-3.0` · Predecessor to GoosicReborn |
 | **[CapriGPT-OLD-](https://github.com/AnalogicGoose/CapriGPT-OLD-)** | Early local Windows desktop companion prototype (Ollama/Qwen + voice dictation). | `JavaScript` `Python` | Derived from Capri; precursor to Stella |
@@ -176,7 +205,7 @@ An animated original character for Windows, with `"Hey Stella"` wake-word voice 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/apple/toolkit-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/apple/toolkit-light.svg" />
-  <img src="../assets/apple/toolkit-light.svg" alt="Native apps and systems: Rust, SwiftUI and AppKit, WinUI 3 and C#, GTK 4, GPUI, wgpu and GLSL. Desktop AI and tooling: Electron, JavaScript, Python, multi-OS CI. Games and worlds: UEFN, Unreal Engine, Roblox Studio, Godot 4." width="100%" />
+  <img src="../assets/apple/toolkit-light.svg" alt="Native apps and systems: Rust, GPUI, wgpu and Direct3D 11, WGSL / HLSL / GLSL, SwiftUI and WinUI 3. Desktop AI and tooling: Python, llama.cpp, Electron and JavaScript, Multi-OS CI. Games and worlds: UEFN, Unreal Engine, Roblox Studio, Godot 4." width="100%" />
 </picture>
 </p>
 
@@ -207,7 +236,7 @@ An animated original character for Windows, with `"Hey Stella"` wake-word voice 
         <strong>B1structor</strong>
       </a><br />
       <sub>Bismarck Flores</sub><br /><br />
-      <sub>SparkGlass · GoosicReborn · tuf-controls · ag-blackout · BarbAI · Godot side quests</sub>
+      <sub>SparkGlass · GoosicReborn · Glint · tuf-controls · ag-blackout · BarbAI · Godot side quests</sub>
     </td>
     <td align="center" width="33%" valign="top">
       <a href="https://github.com/Chocoyito01">
@@ -215,7 +244,7 @@ An animated original character for Windows, with `"Hey Stella"` wake-word voice 
         <strong>Chocoyito01</strong>
       </a><br />
       <sub>Coco (<a href="https://github.com/Chocoyito1">Chocoyito1</a>)</sub><br /><br />
-      <sub>Stella · CapriGPT-OLD-</sub>
+      <sub>Glint · Stella · CapriGPT-OLD-</sub>
     </td>
   </tr>
 </table>
